@@ -1,0 +1,3 @@
+Sample DOCX File
+This is a paragraph inside a sample Word document.
+It will be used to test the PDF/Document Parser.

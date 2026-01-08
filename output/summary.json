@@ -1,0 +1,78 @@
+[
+  {
+    "file_name": "document1.docx",
+    "status": "success",
+    "pages": null,
+    "tables": [],
+    "metadata": {
+      "author": "python-docx",
+      "title": ""
+    }
+  },
+  {
+    "file_name": "document2.docx",
+    "status": "success",
+    "pages": null,
+    "tables": [
+      "output\\tables\\document2.docx_table_1.csv"
+    ],
+    "metadata": {
+      "author": "python-docx",
+      "title": ""
+    }
+  },
+  {
+    "file_name": "notes.txt",
+    "status": "success",
+    "pages": null,
+    "tables": [],
+    "metadata": {}
+  },
+  {
+    "file_name": "sample1.pdf",
+    "status": "success",
+    "pages": 1,
+    "tables": [],
+    "metadata": {
+      "/CreationDate": "D:20250926052100Z"
+    }
+  },
+  {
+    "file_name": "sample_info_document.docx",
+    "status": "success",
+    "pages": null,
+    "tables": [],
+    "metadata": {
+      "author": "python-docx",
+      "title": ""
+    }
+  },
+  {
+    "file_name": "sample_table.docx",
+    "status": "success",
+    "pages": null,
+    "tables": [
+      "output\\tables\\sample_table.docx_table_1.csv"
+    ],
+    "metadata": {
+      "author": "python-docx",
+      "title": ""
+    }
+  },
+  {
+    "file_name": "table.pdf",
+    "status": "success",
+    "pages": 1,
+    "tables": [
+      "output\\tables\\table.pdf_table_1_1.csv"
+    ],
+    "metadata": {
+      "/Author": "Mary",
+      "/CreationDate": "D:20110123144232-05'00'",
+      "/Creator": "Acrobat PDFMaker 9.0 for Word",
+      "/ModDate": "D:20140304212414-05'00'",
+      "/Producer": "Adobe PDF Library 9.0",
+      "/SourceModified": "D:20110123172633"
+    }
+  }
+]

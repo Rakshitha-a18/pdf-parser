@@ -1,0 +1,6 @@
+os
+json
+PyPDF2
+python-docx
+pandas
+pdfplumber

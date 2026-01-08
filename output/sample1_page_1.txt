@@ -1,0 +1,3 @@
+Hello!
+This is a sample PDF file.
+It contains simple text for testing.

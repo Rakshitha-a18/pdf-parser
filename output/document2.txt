@@ -1,0 +1,4 @@
+Sample Document for Testing
+This document is created to test text and table extraction using Python.
+Below is a sample table containing employee information:
+This concludes the sample data for extraction testing.
